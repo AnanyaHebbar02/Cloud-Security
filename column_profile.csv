@@ -1,0 +1,64 @@
+Idx,Column,Class,Missing,Unique,Examples
+1,frame.time,double,156586,156588,
+2,ip.src_host,double,149809,149810,
+3,ip.dst_host,double,136372,136373,
+4,arp.dst.proto_ipv4,double,2976,2977,
+5,arp.opcode,double,0,3,0 | 1 | 2
+6,arp.hw.size,double,0,2,0 | 6
+7,arp.src.proto_ipv4,double,1574,1575,
+8,icmp.checksum,double,0,13187,0 | 4 | 8
+9,icmp.seq_le,double,0,13824,0 | 1 | 17
+10,icmp.transmit_timestamp,double,0,84,0 | 76471910 | 76496315
+11,icmp.unused,double,0,1,0
+12,http.file_data,double,9471,9472,
+13,http.content_length,double,0,33,0 | 1 | 5
+14,http.request.uri.query,double,2751,2752,
+15,http.request.method,double,7196,7197,
+16,http.referer,double,290,291,
+17,http.request.full_uri,double,7174,7175,
+18,http.request.version,double,7196,7197,
+19,http.response,double,0,2,0 | 1
+20,http.tls_port,double,0,1,0
+21,tcp.ack,double,0,27929,0 | 1 | 2
+22,tcp.ack_raw,double,0,94716,0 | 168003 | 199587
+23,tcp.checksum,double,0,55513,0 | 1 | 2
+24,tcp.connection.fin,double,0,2,0 | 1
+25,tcp.connection.rst,double,0,2,0 | 1
+26,tcp.connection.syn,double,0,2,0 | 1
+27,tcp.connection.synack,double,0,2,0 | 1
+28,tcp.dstport,double,0,23188,0 | 35 | 52
+29,tcp.flags,double,0,9,0 | 2 | 4
+30,tcp.flags.ack,double,0,2,0 | 1
+31,tcp.len,double,0,786,0 | 2 | 4
+32,tcp.options,double,79280,79288,0 | 67 | 123
+33,tcp.payload,double,34608,34692,0 | 2 | 3
+34,tcp.seq,double,0,18199,0 | 4e-05 | 4.1e-05
+35,tcp.srcport,double,367,32549,0 | 19 | 22
+36,udp.port,double,0,32,0 | 15 | 21
+37,udp.stream,double,0,14492,0 | 12 | 53
+38,udp.time_delta,double,0,39,0 | 7 | 12
+39,dns.qry.name,double,0,1430,0 | 3.2e-05 | 4.1e-05
+40,dns.qry.name.len,double,29,31,
+41,dns.qry.qu,double,0,66,0 | 21 | 22
+42,dns.qry.type,double,0,1,0
+43,dns.retransmission,double,0,4,0 | 1 | 12
+44,dns.retransmit_request,double,0,2,0 | 1
+45,dns.retransmit_request_in,double,0,1,0
+46,mqtt.conack.flags,double,1289,1290,
+47,mqtt.conflag.cleansess,double,0,2,0 | 1
+48,mqtt.conflags,double,0,2,0 | 2
+49,mqtt.hdrflags,double,0,5,0 | 16 | 32
+50,mqtt.len,double,0,4,0 | 2 | 12
+51,mqtt.msg_decoded_as,double,0,1,0
+52,mqtt.msg,double,1246,1247,
+53,mqtt.msgtype,double,0,5,0 | 1 | 2
+54,mqtt.proto_len,double,0,2,0 | 4
+55,mqtt.protoname,double,1250,1251,
+56,mqtt.topic,double,1246,1247,
+57,mqtt.topic_len,double,0,2,0 | 24
+58,mqtt.ver,double,0,2,0 | 4
+59,mbtcp.len,double,0,1,0
+60,mbtcp.trans_id,double,0,1,0
+61,mbtcp.unit_id,double,0,1,0
+62,Attack_label,double,0,2,0 | 1
+63,Attack_type,cell,0,15,Backdoor | DDoS_HTTP | DDoS_ICMP
